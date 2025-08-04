@@ -1,3 +1,4 @@
+HEAD
 # Nuxt Minimal Starter
 
 Look at the [Nuxt documentation](https://nuxt.com/docs/getting-started/introduction) to learn more.
@@ -73,3 +74,7 @@ bun run preview
 ```
 
 Check out the [deployment documentation](https://nuxt.com/docs/getting-started/deployment) for more information.
+
+# nordic_land_project
+Nordic Store with Stack Nuxt4 + TailwindCSS + Pinia + Supabase + Prisma
+97a6b2fb4e994e3b1e0469d24aea1380eab9adf5
